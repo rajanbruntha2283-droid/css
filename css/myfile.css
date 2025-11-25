@@ -1,0 +1,18 @@
+h1
+{
+    background-color:rgb(13, 112, 10);
+}
+h2
+{
+    background-color: rgb(3, 55, 150);
+}
+h3
+{
+    background-color: rgb(7, 107, 107);
+}
+p
+{ 
+    border: 10px dashed rgba(99, 3, 56, 0.747);
+    font-size: 40px;
+    text-align: justify;
+}
